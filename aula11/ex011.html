@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nascionalidades</title>
+</head>
+
+<body>
+    <h1>ONDE VOCE MORA?</h1>
+    Digite seu país: <input type="text" name="txtnas" id="txtnas">
+
+    <input type="button" value="verificar" onclick="verificar()">
+    <div id="res">
+
+    </div>
+
+    <p id="result"></p>
+
+
+    <script>
+        const txtn = document.querySelector('#txtnas')
+
+        function verificar() {
+            const nas = txtn.value.toUpperCase();
+
+            res.innerHTML = `Voce vive em <strong>${nas} </strong>`
+
+            if (nas == 'BRASIL') {
+                result.innerHTML = `Voce mora no Brasil!`
+            } else {
+                result.innerHTML = 'Voce esta morando em um pais diferente do Brasil!'
+            }
+        }
+    </script>
+</body>
+
+</html>

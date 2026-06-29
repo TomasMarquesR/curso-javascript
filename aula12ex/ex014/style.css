@@ -1,0 +1,46 @@
+body {
+    background-color: rgba(70, 142, 236);
+    font: normal 16px Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    color: aliceblue;
+    text-align: center;
+}
+
+h1,
+p {
+    color: black;
+}
+
+section {
+    background-color: rgba(255, 255, 255, 0.8);
+    border-radius: 10px;
+    padding: 15px;
+    width: 500px;
+    margin: auto;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.5);
+}
+
+#imagem {
+    display: block;
+    margin: 20px auto;
+    width: 260px;
+    height: 260px;
+    border-radius: 50%;
+}
+
+#msg {
+    text-align: center;
+    font-size: 1.2em;
+    margin-bottom: 20px;
+}
+
+footer {
+    color: aliceblue;
+    text-align: center;
+
+
+}
